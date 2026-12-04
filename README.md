@@ -1,4 +1,10 @@
 <h1 align="center">Hi 👋, I'm Yaksh Desai</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Aspiring+Software+Developer;Exploring+AI+%26+Web+Development" />
+</p>
+
+
+
 <h3 align="center">B.Tech CSE Student | Aspiring Developer</h3>
 
 <p align="center">
